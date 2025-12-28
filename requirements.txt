@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-jose
+passlib[bcrypt]
+python-multipart
+sentence-transformers
+numpy
